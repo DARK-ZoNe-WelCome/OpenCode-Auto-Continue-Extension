@@ -19,20 +19,6 @@
 
 ---
 
-## Preview
-
-<p align="center">
-  <img src="docs/panel-preview.svg" alt="OpenCode Auto Continue panel preview" width="100%" />
-</p>
-
-<p align="center">
-  <img src="docs/usage-demo.svg" alt="OpenCode Auto Continue usage demo" width="100%" />
-</p>
-
-> The visuals above are lightweight UI previews included in the repo. You can replace them with real screenshots/GIFs from your browser anytime (`docs/`).
-
----
-
 ## Why this exists
 
 When OpenCode finishes a task, you often want to send the next instruction automatically (for long workflows, iterative coding, or multi-step project work).
@@ -46,7 +32,7 @@ This extension does that **safely**:
 
 ---
 
-## ? Features
+## Features
 
 ### Smart & safe auto-send
 - **API-first detection** using OpenCode local API/SSE state
@@ -83,7 +69,7 @@ This extension does that **safely**:
 
 ---
 
-## ?? How it works
+## How it works
 
 1. You arm Auto Continue (or track sessions in Multi-session mode).
 2. The extension watches OpenCode state (API-first).
@@ -94,7 +80,7 @@ This makes it suitable for both short replies and long tasks (including multi-ho
 
 ---
 
-## ?? Installation (Chrome / Edge)
+## Installation (Chrome / Edge)
 
 1. Open `chrome://extensions` (or `edge://extensions`)
 2. Enable **Developer mode**
@@ -104,9 +90,9 @@ This makes it suitable for both short replies and long tasks (including multi-ho
 
 ---
 
-## ?? Usage
+## Usage
 
-### Option A ? Single conversation (normal mode)
+### Option A  Single conversation (normal mode)
 1. Open an OpenCode conversation.
 2. Turn **Auto Continue** ON.
 3. Write your custom message.
@@ -114,14 +100,14 @@ This makes it suitable for both short replies and long tasks (including multi-ho
 5. Click **Start**.
 6. The extension will send only after OpenCode stops and idle is confirmed.
 
-### Option B ? Multiple tabs (recommended)
+### Option B  Multiple tabs (recommended)
 Use this when you have multiple conversations open in separate tabs.
 
 1. Open each conversation in its own tab.
 2. In each tab, configure Auto Continue and click **Start**.
 3. Each tab manages its own session independently.
 
-### Option C ? Multi-session manager (one tab controls multiple sessions)
+### Option C  Multi-session manager (one tab controls multiple sessions)
 1. Keep at least one OpenCode tab open.
 2. Turn **Multi-session** ON.
 3. Click **Add current** or **Refresh list**.
@@ -133,7 +119,7 @@ Use this when you have multiple conversations open in separate tabs.
 
 ---
 
-## ??? Safety behavior (important)
+## Safety behavior (important)
 
 The extension is intentionally conservative.
 
@@ -148,23 +134,22 @@ After a send, it waits for the next run/stop cycle (with safe recovery logic) be
 
 ---
 
-## ?? Project structure
+## Project structure
 
 ```text
-.
-??? manifest.json      # MV3 extension manifest
-??? bridge-main.js     # Page-context bridge for API/SSE access
-??? content.js         # Main UI + detection + auto-send logic
-??? styles.css         # Panel styling
-??? docs/              # README preview/demo assets
-??? README.md
-??? LICENSE
-??? .gitignore
+ manifest.json      # MV3 extension manifest
+ bridge-main.js     # Page-context bridge for API/SSE access
+ content.js         # Main UI + detection + auto-send logic
+ styles.css         # Panel styling
+ docs/              # README preview/demo assets
+ README.md
+ LICENSE
+ .gitignore
 ```
 
 ---
 
-## ?? Local development
+## Local development
 
 1. Edit the code
 2. Go to `chrome://extensions` / `edge://extensions`
@@ -173,7 +158,7 @@ After a send, it waits for the next run/stop cycle (with safe recovery logic) be
 
 ---
 
-## ?? Troubleshooting
+## Troubleshooting
 
 ### The extension doesn't send
 - Make sure Auto Continue is ON and you clicked **Start**
@@ -193,7 +178,7 @@ After a send, it waits for the next run/stop cycle (with safe recovery logic) be
 
 ---
 
-## ??? Roadmap ideas
+## Roadmap ideas
 
 - Real screenshots/GIFs from live usage
 - Per-session message presets/templates
@@ -202,7 +187,7 @@ After a send, it waits for the next run/stop cycle (with safe recovery logic) be
 
 ---
 
-## ?? Contributing
+## Contributing
 
 Issues and pull requests are welcome.
 
@@ -214,6 +199,6 @@ If you report a bug, please include:
 
 ---
 
-## ?? License
+## License
 
-MIT ? see [LICENSE](LICENSE).
+MIT  see [LICENSE](LICENSE).
